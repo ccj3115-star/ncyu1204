@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+<body onLoad='show()'>
+  <div id='mood'>
+    <img id='ico'>
+  </div>
+</body>
+<div id='answer'>
+  <h2>您最近的心情是什麼呢?</h2>
+  <p>請選擇一個最符合您最近的心情吧!</p>
+
+  <button onclick="showmood('happy')">開心</button>
+  <button onclick="showmood('calm')">平靜</button>
+  <button onclick="showmood('content')">焦慮</button>
+  <button onclick="showmood('sad')">難過</button>
+
+  <div id='result'>
+   <h2 id='title'>選擇您的心情</h2>
+   <img id='moodImg' scr='' width='500'>
+   <p id='content'>點擊上面按鈕，查看心情介紹!</p>
+
+  </div>
+<button id="backBtn" onclick="resetmood()" style="display:none;">
+    返回
+</button>
+
+<img id='logo' src='https://ccj3115-star.github.io/ncyu1204/moodddd1.jpg' width='500px' alt='moodddd'>
+  
+<h2>記錄下您最近的心情</h2>
+<h3>您的名字</h3>
+<input type='text' id='titlee' size='50'></input>
+<h3>留言</h3>
+<textarea id='contentt' cols='50' rows='8'></textarea>
+<br>
+<button id='btn'>送出</button>
+<div id='list'>
+  <div id='news'>
+    <h2>心情留言板</h2>
+    <p>願大家每天都能擁有好心情！<br>不管今天是晴天還是雨天， 都記得要好好照顧自己。<br>祝福每個人都能找到屬於自己的幸福，<br> 帶著笑容迎接每一天！</p><hr>
+  </div>
+</div>
+    <script src="./script.js"></script>
+  </body>
+</html>
